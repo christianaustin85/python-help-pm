@@ -1,0 +1,39 @@
+{
+    // Debug configurations for this repo.
+    // Open the "Run and Debug" panel (Ctrl+Shift+D) and pick one of these
+    // from the dropdown at the top, then press F5.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            // Runs whatever .py file you currently have open and focused.
+            // This is the one you will use most often.
+            "name": "Python: Debug the file I'm looking at",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "cwd": "${fileDirname}",
+
+            // IMPORTANT: this is what makes the debugger stop on an
+            // unhandled exception *at the line that threw it*, instead of
+            // just printing a traceback and exiting. Leave it on.
+            "justMyCode": true
+        },
+        {
+            // Use this when a *test* is failing and you want to stop inside it.
+            // You can also just click the little bug icon next to a test in
+            // the Testing panel, which does the same thing.
+            "name": "Python: Debug the tests in this folder",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "pytest",
+            "args": [
+                "${fileDirname}",
+                "-v"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+# Shopping list
+# Exercise 6 edits this file on purpose. Nothing here is real.
+
+milk
+bread
+eggs
+coffee

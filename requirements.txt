@@ -1,0 +1,3 @@
+# The only dependency in this repo. Install it with:
+#   pip install -r requirements.txt
+pytest>=8.0

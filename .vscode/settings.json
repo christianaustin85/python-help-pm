@@ -1,0 +1,33 @@
+{
+    // Turns on the Testing panel (the flask/beaker icon in the left sidebar).
+    // Without this, VS Code does not know this project uses pytest.
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestArgs": [
+        "exercises"
+    ],
+
+    // Show failing tests inline in the editor.
+    "python.analysis.typeCheckingMode": "off",
+    "files.trimTrailingWhitespace": true,
+
+    // --- Why this is here -------------------------------------------------
+    // On Windows, the virtual environment in .venv is a *Windows* environment:
+    // its interpreter is .venv\Scripts\python.exe. When you press F5, VS Code
+    // launches that interpreter inside the integrated terminal.
+    //
+    // If your default terminal profile is WSL, Git Bash, or any other POSIX
+    // shell, it gets handed a path like C:\Users\you\.venv\Scripts\activate,
+    // treats every backslash as an escape character, and fails with
+    // "command not found: C:Usersyou.venvScriptsactivate".
+    //
+    // A Linux shell cannot run a Windows interpreter. This pins the terminal
+    // for THIS WORKSPACE ONLY to PowerShell so the two match. Your global
+    // default terminal everywhere else is untouched.
+    //
+    // If you would rather work entirely inside WSL, delete this line, reopen
+    // the folder with "WSL: Reopen Folder in WSL", and build a Linux venv
+    // from inside WSL instead. See the Troubleshooting section of README.md.
+    // Do not mix the two.
+    "terminal.integrated.defaultProfile.windows": "PowerShell"
+}
