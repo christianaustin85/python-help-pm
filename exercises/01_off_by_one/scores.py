@@ -8,7 +8,7 @@ Something in here is wrong. Do not stare at it -- use the debugger.
 def average_score(scores):
     """Return the average of a list of test scores."""
     total = 0
-    for i in range(1, len(scores)):
+    for i in range(len(scores)):
         total += scores[i]
     return total / len(scores)
 
@@ -27,3 +27,4 @@ if __name__ == "__main__":
     my_scores = [90, 80, 100, 70]
     print("average:", average_score(my_scores))
     print("highest:", highest_score(my_scores))
+
